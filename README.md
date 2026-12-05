@@ -6,7 +6,10 @@
 A free, open-source document scanner for Android that works fully offline.<br>
 No account, no ads, no tracking.
 
-[**Download the APK**](https://github.com/rumman999/doku-scan/releases/latest) ·
+<a href="https://play.google.com/store/apps/details?id=com.spycakes.dokuscan"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="80" /></a>
+
+[**Get it on Google Play**](https://play.google.com/store/apps/details?id=com.spycakes.dokuscan) ·
+[Download the APK](https://github.com/rumman999/doku-scan/releases/latest) ·
 [Website](https://rumman.is-a.dev/doku-scan/) ·
 [Privacy Policy](https://rumman.is-a.dev/doku-scan/privacy.html)
 
@@ -27,6 +30,10 @@ Google Drive backup.
 - **Optional Google Drive backup**: back up to a folder in your own Drive and restore everything after reinstalling. The app can only see files it created.
 
 ## Install
+
+**Google Play (recommended):** [Doku Scan on Google Play](https://play.google.com/store/apps/details?id=com.spycakes.dokuscan). Updates install automatically.
+
+**APK:** if you don't use Google Play:
 
 1. Download `DokuScan-v*.apk` from the [latest release](https://github.com/rumman999/doku-scan/releases/latest) on your Android phone.
 2. Open it and allow installs from this source when asked.
